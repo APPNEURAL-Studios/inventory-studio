@@ -1,0 +1,106 @@
+{
+  "slug": "inventory-studio",
+  "host": "inventory",
+  "title": "Inventory Studio",
+  "tagline": "Stock, warehouse and supply chain tracking",
+  "description": "## Microservices Used",
+  "editors": [
+    {
+      "category": "Inventory Editors",
+      "name": "Stock Level Editor",
+      "desc": "Real-time stock quantity management"
+    },
+    {
+      "category": "Inventory Editors",
+      "name": "Warehouse Layout Editor",
+      "desc": "Warehouse zone and layout design"
+    },
+    {
+      "category": "Inventory Editors",
+      "name": "SKU Editor",
+      "desc": "Product SKU definition"
+    },
+    {
+      "category": "Inventory Editors",
+      "name": "Purchase Order Editor",
+      "desc": "PO creation and approval"
+    },
+    {
+      "category": "Inventory Editors",
+      "name": "Supplier Editor",
+      "desc": "Vendor and supplier records"
+    },
+    {
+      "category": "Inventory Editors",
+      "name": "Shipment Tracking Editor",
+      "desc": "Inbound/outbound shipment tracking"
+    },
+    {
+      "category": "Inventory Editors",
+      "name": "Reorder Rule Editor",
+      "desc": "Automatic reorder thresholds"
+    },
+    {
+      "category": "Inventory Editors",
+      "name": "Batch/Lot Editor",
+      "desc": "Batch and lot number tracking"
+    },
+    {
+      "category": "Inventory Editors",
+      "name": "Barcode/Label Editor",
+      "desc": "Barcode and label generation"
+    },
+    {
+      "category": "Inventory Editors",
+      "name": "Inventory Audit Editor",
+      "desc": "Cycle count and audit records"
+    },
+    {
+      "category": "Inventory Editors",
+      "name": "Demand Forecast Editor",
+      "desc": "Demand prediction modeling"
+    },
+    {
+      "category": "Inventory Editors",
+      "name": "Return/RMA Editor",
+      "desc": "Return merchandise authorization"
+    },
+    {
+      "category": "Inventory Editors",
+      "name": "Bin Location Editor",
+      "desc": "Bin/shelf location mapping"
+    },
+    {
+      "category": "Inventory Editors",
+      "name": "Supply Chain Map Editor",
+      "desc": "End-to-end supply chain visualization"
+    },
+    {
+      "category": "Inventory Editors",
+      "name": "Inventory Report Editor",
+      "desc": "Stock and turnover reporting"
+    }
+  ],
+  "services": [
+    [
+      "inventory",
+      "new"
+    ],
+    [
+      "catalog",
+      "core"
+    ],
+    [
+      "product",
+      "core"
+    ],
+    [
+      "order",
+      "core"
+    ],
+    [
+      "workflow",
+      "core"
+    ]
+  ]
+}
