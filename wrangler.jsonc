@@ -24,19 +24,8 @@
         { "pattern": "inventory.studio.appneural.com", "custom_domain": true }
       ],
       "observability": { "enabled": true }
-    },
-
-    "dev": {
-      "name": "inventory-studio-dev",
-      "workers_dev": true,
-      "assets": {
-        "directory": "./site",
-        "not_found_handling": "single-page-application"
-      },
-      "routes": [
-        { "pattern": "inventory-dev.studio.appneural.com", "custom_domain": true }
-      ],
-      "observability": { "enabled": true }
     }
+
+
   }
 }
